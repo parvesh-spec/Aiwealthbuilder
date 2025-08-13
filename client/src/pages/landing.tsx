@@ -72,10 +72,10 @@ export default function Landing() {
             <p className="text-blue-200">Premier AI Education Platform</p>
           </div>
 
-          <div className="max-w-6xl mx-auto">
-            <div className="grid lg:grid-cols-2 gap-12 items-center">
-              {/* Left Column - Main Message */}
-              <div>
+          <div className="max-w-4xl mx-auto">
+            <div className="flex flex-col gap-8">
+              {/* Main Message */}
+              <div className="text-center">
                 {/* FOMO Alert */}
                 <div className="mb-6 bg-red-600 px-4 py-2 rounded-lg border-2 border-yellow-400 animate-pulse">
                   <span className="text-yellow-400 font-bold text-sm uppercase tracking-wide">⚡ URGENT: Session Filling Fast!</span>
@@ -147,8 +147,8 @@ export default function Landing() {
                 </div>
               </div>
 
-              {/* Right Column - Visual Element */}
-              <div className="relative">
+              {/* Visual Element */}
+              <div className="relative max-w-lg mx-auto">
                 <img src={heroImage} alt="AI software development professional" className="rounded-xl shadow-2xl w-full h-auto" />
                 
                 {/* Floating Stats */}
@@ -187,7 +187,7 @@ export default function Landing() {
             </div>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-8 mb-16">
+          <div className="space-y-6 mb-16 max-w-2xl mx-auto">
             {/* Before AI */}
             <div className="text-center p-6 border-2 border-red-200 rounded-lg bg-red-50">
               <div className="text-4xl mb-4">😰</div>
@@ -219,7 +219,7 @@ export default function Landing() {
           </div>
 
           {/* Market Stats with Urgency */}
-          <div className="grid md:grid-cols-3 gap-6 text-center mb-8">
+          <div className="space-y-4 mb-8 max-w-2xl mx-auto">
             <div className="bg-red-100 p-6 rounded-lg border-2 border-red-300">
               <div className="text-4xl font-black text-red-600 mb-2">₹184B</div>
               <p className="text-red-800 font-bold">India AI Market by 2030</p>
@@ -264,7 +264,7 @@ export default function Landing() {
             </p>
           </div>
 
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
+          <div className="flex flex-col gap-8 max-w-3xl mx-auto">
             {/* Learning Modules */}
             <div className="space-y-6">
               <div className="bg-white p-6 rounded-lg shadow-lg border-l-4 border-primary">
@@ -317,7 +317,7 @@ export default function Landing() {
             </div>
 
             {/* Success Showcase Image */}
-            <div className="relative">
+            <div className="relative max-w-lg mx-auto">
               <img src={successImage} alt="AI technology transformation success" className="rounded-xl shadow-xl w-full h-auto" />
               
               {/* Overlay Stats */}
@@ -349,7 +349,7 @@ export default function Landing() {
             <p className="text-lg text-gray-600">See how professionals from your industry transformed their careers</p>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-8 mb-12">
+          <div className="space-y-6 mb-12 max-w-2xl mx-auto">
             {/* Testimonial 1 - Competitive Pressure */}
             <div className="bg-gradient-to-br from-red-50 to-red-100 p-8 rounded-xl shadow-lg border-2 border-red-200">
               <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=150&h=150" alt="Rohit Kumar success story" className="w-20 h-20 rounded-full mx-auto mb-4 object-cover" />
@@ -414,7 +414,7 @@ export default function Landing() {
       <section className="py-16 bg-gradient-to-br from-gray-900 to-blue-900 text-white">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
-            <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <div className="flex flex-col gap-8 max-w-3xl mx-auto text-center">
               {/* Company/Instructor Info */}
               <div>
                 <div className="mb-8">
@@ -461,8 +461,7 @@ export default function Landing() {
               </div>
 
               {/* Company Team/Office Image */}
-              <div>
-                {/* Modern office space with AI/tech professionals */}
+              <div className="max-w-lg mx-auto">
                 <img src={aiTechImage} alt="CampusForWisdom AI technology and innovation" className="rounded-xl shadow-2xl w-full h-auto" />
                 
                 {/* Achievement Badges */}
@@ -504,7 +503,7 @@ export default function Landing() {
           {/* Live Activity Feed */}
           <div className="bg-gradient-to-r from-red-500 to-orange-500 text-white p-6 rounded-lg mb-8">
             <h3 className="text-2xl font-bold mb-4">🔥 LIVE REGISTRATIONS HAPPENING NOW!</h3>
-            <div className="grid md:grid-cols-3 gap-4 text-center">
+            <div className="space-y-3 text-center">
               <div className="bg-white bg-opacity-20 rounded-lg p-3">
                 <div className="text-2xl font-bold">⏰</div>
                 <p className="text-sm">Session starts in 4 days</p>
@@ -602,7 +601,7 @@ export default function Landing() {
             
             <div className="bg-white bg-opacity-20 backdrop-blur-sm rounded-lg p-8 mb-8">
               <h3 className="text-2xl font-bold mb-4">🚨 Last Chance Warning</h3>
-              <div className="grid md:grid-cols-3 gap-6 text-center">
+              <div className="space-y-4 text-center max-w-lg mx-auto">
                 <div>
                   <div className="text-3xl font-bold mb-2">2025</div>
                   <p className="text-orange-200">The AI Transformation Year</p>
