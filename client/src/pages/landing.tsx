@@ -6,6 +6,9 @@ import { RegistrationForm } from "@/components/registration-form";
 import { Button } from "@/components/ui/button";
 import { useToast } from "@/hooks/use-toast";
 import { apiRequest } from "@/lib/queryClient";
+import heroImage from "@assets/generated_images/AI_developer_workspace_ec2bcb04.png";
+import successImage from "@assets/generated_images/Success_celebration_professional_9d2d268f.png";
+import aiTechImage from "@assets/generated_images/AI_technology_visualization_ccb0a7f2.png";
 
 export default function Landing() {
   const [, setLocation] = useLocation();
@@ -146,8 +149,7 @@ export default function Landing() {
 
               {/* Right Column - Visual Element */}
               <div className="relative">
-                {/* Professional AI developer working on multiple screens */}
-                <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1000&h=800" alt="AI software development professional" className="rounded-xl shadow-2xl w-full h-auto" />
+                <img src={heroImage} alt="AI software development professional" className="rounded-xl shadow-2xl w-full h-auto" />
                 
                 {/* Floating Stats */}
                 <div className="absolute top-4 right-4">
@@ -316,8 +318,7 @@ export default function Landing() {
 
             {/* Success Showcase Image */}
             <div className="relative">
-              {/* AI technology and success visualization */}
-              <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1000&h=800" alt="AI technology transformation success" className="rounded-xl shadow-xl w-full h-auto" />
+              <img src={successImage} alt="AI technology transformation success" className="rounded-xl shadow-xl w-full h-auto" />
               
               {/* Overlay Stats */}
               <div className="absolute inset-0 bg-black bg-opacity-50 rounded-xl flex items-center justify-center">
@@ -462,7 +463,7 @@ export default function Landing() {
               {/* Company Team/Office Image */}
               <div>
                 {/* Modern office space with AI/tech professionals */}
-                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1000&h=800" alt="CampusForWisdom team and modern office space" className="rounded-xl shadow-2xl w-full h-auto" />
+                <img src={aiTechImage} alt="CampusForWisdom AI technology and innovation" className="rounded-xl shadow-2xl w-full h-auto" />
                 
                 {/* Achievement Badges */}
                 <div className="grid grid-cols-2 gap-4 mt-6">
